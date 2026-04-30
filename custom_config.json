@@ -1,0 +1,48 @@
+{
+  "myoperator": {
+    "base_url": "https://in.app.myoperator.com",
+    "call_logs_url": "https://in.app.myoperator.com/logs",
+    "login_url": "https://in.app.myoperator.com/users/login",
+    "page_load_timeout_ms": 30000,
+    "table_wait_timeout_ms": 10000
+  },
+  "your_dashboard": {
+    "login_url": "https://truckmitr.com/admin",
+    "leads_url": "https://truckmitr.com/social-leads/create",
+    "session_file": "dashboard_session.json",
+    "submit_timeout_ms": 15000,
+    "login_field_type": "mobile",
+    "password_field_name": "password"
+  },
+  "scraping": {
+    "interval_seconds": 15,
+    "max_rows_per_run": 100,
+    "headless": false,
+    "scroll_pause_ms": 1000
+  },
+  "assignment": {
+    "team_members": [
+      "Ankit Singh",
+      "Raksha",
+      "Pallvi",
+      "Pooja Chaudhary",
+      "Pawan"
+    ],
+    "state_file": "assignment_state.json"
+  },
+  "lead_submission": {
+    "default_source": "TollFree",
+    "default_role": "driver",
+    "retry_max": 3,
+    "retry_delay_seconds": 5
+  },
+  "deduplication": {
+    "store_file": "session_ledger.json"
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "logs/custom_monitor.log",
+    "max_bytes": 5242880,
+    "backup_count": 5
+  }
+}

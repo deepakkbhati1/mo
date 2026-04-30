@@ -1,0 +1,53 @@
+{
+  "myoperator": {
+    "base_url": "https://in.app.myoperator.com",
+    "call_logs_url": "https://in.app.myoperator.com/logs",
+    "login_url": "https://in.app.myoperator.com/users/login",
+    "login_check_url": "https://in.app.myoperator.com/logs",
+    "otp_required": true
+  },
+  "truckmitr": {
+    "login_url": "https://truckmitr.com/admin",
+    "leads_url": "https://truckmitr.com/social-leads/create",
+    "session_file": "truckmitr_session.json",
+    "submit_timeout_ms": 15000
+  },
+  "scraping": {
+    "interval_seconds": 45,
+    "page_load_timeout_ms": 30000,
+    "table_wait_timeout_ms": 15000,
+    "max_rows_per_run": 100,
+    "headless": true
+  },
+  "telecallers": [
+    "Pooja Pal",
+    "Sonam",
+    "Raksha",
+    "Ankit Singh",
+    "Pallvi",
+    "Pooja Chaudhary",
+    "Pawan",
+    "Ritesh"
+  ],
+  "submission": {
+    "max_retries": 3,
+    "retry_delay_seconds": 5
+  },
+  "deduplication": {
+    "store_file": "processed_ids.json",
+    "max_ids_in_memory": 50000
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "logs/monitor.log",
+    "max_bytes": 5242880,
+    "backup_count": 5
+  },
+  "filters": {
+    "call_statuses": [
+      "missed",
+      "voicemail"
+    ],
+    "priority_repeat_threshold": 2
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cookies": [
+    {
+      "name": "XSRF-TOKEN",
+      "value": "eyJpdiI6ImFzRkVpeGhQUkthWGw3anZXSGlmSmc9PSIsInZhbHVlIjoiNGtJNW1TbCtxWWlxMUFlVGo5a1IvTDB4U09MZFQ2VHdJRXhJd1RJWVBRSEZaUVU5enR6SHpHcHFwTElpTitxMUZPWWo3MlNWQlFkVHlJbUg5bkJHeVRZdWJZdkFTaldzT1l0RXh6ZFVuTHg1YzFzMTZ4YlhLN0VuUENXRlVrL2ciLCJtYWMiOiI2MDEwNDA3M2E0MTdlNmVjOWM5YjdmNGQ3NWZjMTE0ZDJjNThlMmQ2ZDk5ZmZhNDBjNWJlZGYwNTc4MDY2ZWZjIiwidGFnIjoiIn0%3D",
+      "domain": ".truckmitr.com",
+      "path": "/",
+      "expires": 1777467589.608063,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "truckmitr_session",
+      "value": "eyJpdiI6IjQ5NnU2OVQzZWt5bEdwMGx0aDdqR1E9PSIsInZhbHVlIjoiMEtSdFlyOThzck9YK0hyaHJuZEZjSnJmMUloaHFZdWlwYXNUSVkxRHkvU0hvU2gzVlE5L3h2enJRSktTaW5uZDNoUHZFblpPekhZV2Z1SjRrK01ENy9DbzBNb1cvZXRtSytFV3oxdGZ3USszbnptbHhRU09UdklSUm9wdlJoRHkiLCJtYWMiOiI1NmU2MmM5MDc0NmY4OWY3NDVkMDY4M2RjODY0NWJlM2IzZmMzNTYzNDRkYmZlZDdlMDk3YWExY2JiNWIxMGMxIiwidGFnIjoiIn0%3D",
+      "domain": ".truckmitr.com",
+      "path": "/",
+      "expires": 1777467589.608254,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}

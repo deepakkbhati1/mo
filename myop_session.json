@@ -1,0 +1,59 @@
+{
+  "cookies": [
+    {
+      "name": "__Secure-3PSID",
+      "value": "g.a0008whqE8dY4mQftsBfU9M-nk0ESM9Gphue35_nxoFhoy2BkAB2hQxUBIZ7G8FxHXgrh1EiaAACgYKAfkSARISFQHGX2MiIB-WuZUETosdnQS9q8nXIxoVAUF8yKqxC531mtqvw-Y0XFX6NNGb0076",
+      "domain": "in.app.myoperator.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PAPISID",
+      "value": "ZthUtXtGfOSHFunR/AFDs50Yw7YhVDz5oo",
+      "domain": "in.app.myoperator.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "531=hGlj4O6YWkEjpUXdJX-fkNdrpy5-PlVQkGW2pIuN9czEhQVF5YitpkQsL18VZF-FVyzBnyC3GLVWE9wdkns2j3ulzhRC1Fiv7U1lVQY-6SB7VtjaOf0DQN87W9mTqDVyBzxpQa9s_-JsNh4RCdjJs_RFJz-2zwG2fwKByZWR8qzSHugyamsc0iCJpvTeB6ZZ70TfKk7IZjH1PSX42Q3tA8o1XVNXzS4z0yP3Ogg7PVI2ErPog7jz0ts4QSVIYnOtjMOf3XQJe4XlhSypmpibMWriJGIvJ2zwYKqNYnKkKkwodGHjOt6nY25uCMq63Ds5veBYaCI0m2xt3yjyTFq2ISHkHwi7Zh0pFuq6wbmCi4ncDKs1oYBi4PrC2U6kNQdLTtIzBZPmI221Bg1hfgjs_iNnwec6jGIqfj5OxxkdBvlS6MoAv-qC8g8v28FCHfNZQLDgs-bvtLBWsgKOF1jBuUDT1GivjC8SDLeDhcOYDTQMWeKLcD7-pfdV0Wq2xUQnKukMMznOl6Ba-9FgsaQhtDq_ryYebPq65fEqj5-nl5RiqCPM6085UmoXsSfQHWWivGxwJbIcXaJI8kLBxtSSVJQX_H9DRNxfU-sOVuKpumrgwm4i8HP9w0sHEhBqwI6fyoJkhh4xjUrWW7oWZlY-9CPNCnEZ-6YoE5fEkvCMqVlMLLafBz8g5Kf8SmwqYIkYA92OVmY_xKIxR9B99XTfWdL8orZN4K3sXxIcta6oqtNSAP983ekbP2aS5meDpNzgkkkdmlqwkopM4imwxb7XgpCglMONekndi3f3YX8",
+      "domain": "in.app.myoperator.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSIDTS",
+      "value": "sidts-CjYBhkeRd1rtjZl80pBwn_1FoJx3N8CHN1PKfpXrlUZK0TSmYN6nHadDeXxZ2HboGvAtvaVwWnAQAA",
+      "domain": "in.app.myoperator.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSIDRTS",
+      "value": "sidts-CjYBhkeRd1rtjZl80pBwn_1FoJx3N8CHN1PKfpXrlUZK0TSmYN6nHadDeXxZ2HboGvAtvaVwWnAQAA",
+      "domain": "in.app.myoperator.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__Secure-3PSIDCC",
+      "value": "AKEyXzUsL1tgj7Tf25qS95RmAyvWPDjtfqvBOgYl3l_d5Eb6HZDaiiHVo8uXtAtY1RDkMh86iZQa",
+      "domain": "in.app.myoperator.com",
+      "path": "/",
+      "secure": true,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
