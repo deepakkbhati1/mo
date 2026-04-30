@@ -1,8 +1,28 @@
-[providers]
-playwright = {}
+[phases.setup]
+nixPkgs = [
+    "python3",
+    "glib",
+    "nss",
+    "nspr",
+    "atk",
+    "at-spi2-atk",
+    "libdrm",
+    "mesa",
+    "libX11",
+    "libxcb",
+    "libXcomposite",
+    "libXdamage",
+    "libXext",
+    "libXfixes",
+    "libXrandr",
+    "libgbm",
+    "pango",
+    "cairo",
+    "alsa-lib"
+]
 
 [phases.install]
 cmds = ["pip install -r requirements.txt"]
 
 [start]
-cmd = "python custom_monitor.py"
+cmd = "python monitor.py"
